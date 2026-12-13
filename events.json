@@ -1,20 +1,8 @@
 [
   {
-    "repository": "freeCodeCamp/freeCodeCamp",
-    "description": "freeCodeCamp.org's open-source codebase and curriculum.",
-    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-    "starred_at": "2024-01-15"
-  },
-  {
-    "repository": "microsoft/vscode",
-    "description": "Visual Studio Code is a code editor redefined and optimized for building and debugging modern web and cloud applications.",
-    "url": "https://github.com/microsoft/vscode",
-    "starred_at": "2024-02-20"
-  },
-  {
-    "repository": "github/docs",
-    "description": "The open-source repository for GitHub documentation.",
-    "url": "https://github.com/github/docs",
-    "starred_at": "2024-03-08"
+    "repository": "ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "starred_at": "2026-12-11"
   }
 ]
